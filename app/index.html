@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+      <link rel="icon" href="images/ayungonlogo.png" type="image/png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Ayungon - Negros Oriental Tourism</title>
+     <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav id="navbar">
+    <div class="nav-container">
+        <div class="logo">Ayungon</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#spots">Tourist Spots</a></li>
+            <li><a href="#contact">Visit</a></li>
+        </ul>
+        <div class="mobile-menu" id="mobileMenu">☰</div>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Discover Ayungon</h1>
+        <p>Where Nature Meets History in Negros Oriental</p>
+        <a href="#spots" class="btn">Explore Destinations</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Ayungon</h2>
+    <p class="section-subtitle">A Hidden Gem in Negros Oriental</p>
+
+    <div class="about-content">
+        <div class="about-text fade-section">
+            <p><b>Ayungon</b> is a coastal and upland municipality in Negros Oriental. It sits between forested mountains and the sea. The town balances agriculture, fishing, and forest conservation.</p>
+            <b><p>History</p></b>
+            <p>Ayungon traces its roots to early farming and fishing communities. Spanish era influence remains visible in old structures and religious traditions. During World War II, caves and forests served as refuge for locals. These events shaped the town identity.</p>
+             <b><p>Geography and nature</p></b>
+            <p>Ayungon features virgin forests, waterfalls, caves, rivers, and coastal areas. The upland barangays protect watersheds and wildlife habitats. The coastline supports fishing communities and local trade.</p>
+             <b><p>Culture and people</p></b>
+             <p>Residents value community ties and tradition. Farming and fishing shape daily life. Festivals, church activities, and barangay events bring people together. Hospitality remains a strong local trait.</p>
+             <b><p>Why visit</p></b>
+             <p>• Quiet natural attractions<br>
+• Historical sites with local stories<br>
+• Forest and wildlife areas<br>
+• Rural coastal scenery<br>
+• Local guided experiences</p>
+        
+        </div>
+
+        <div class="about-image fade-section">
+            <img src="images/munipal-ayungon.jpg" alt="Ayungon">
+        </div>
+    </div>
+</section>
+
+<section id="spots">
+    <h2 class="section-title">Tourist Destinations</h2>
+    <p class="section-subtitle">Natural and historical attractions</p>
+
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="natural">Natural</button>
+        <button class="filter-btn" data-category="historical">Historical</button>
+        <button class="filter-btn" data-category="wildlife">Wildlife</button>
+    </div>
+
+    <div class="spots-grid" id="spotsGrid"></div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Plan Your Visit</h2>
+
+    <div class="contact-grid">
+        <div class="contact-card">
+            <div class="contact-icon">🚗</div>
+            <h3>Getting There</h3>
+            <p>85 km from Dumaguete City. Travel time is about three hours.</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">🏨</div>
+            <h3>Accommodation</h3>
+            <p>Local inns and homestays in town proper.</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">⏰</div>
+            <h3>Best Season</h3>
+            <p>Dry months from November to May.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Ayungon Tourism</p>
+</footer>
+
+<div class="modal" id="spotModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <img id="modalImage">
+            <button class="close-modal" id="closeModal">✕</button>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+    </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
